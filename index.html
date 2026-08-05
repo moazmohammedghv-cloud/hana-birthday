@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Hana 🌸</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+ <div class="petals"></div> 
+<audio id="bgMusic" loop>
+
+<source src="assets/music/birthday.mp3" type="audio/mpeg">
+
+</audio>
+<div class="container" id="home">
+
+<h1>Happy Birthday</h1>
+
+<h2>HANNOSHA 🌸</h2>
+
+<p>
+I made something special just for you.
+</p>
+
+<p>
+I hope it makes you smile today.
+</p>
+
+<button onclick="openGift()">
+
+Open Your Gift 🎁
+
+</button>
+ 
+<button onclick="toggleMusic()" id="musicBtn">
+
+🎵 Play Music
+
+</button>
+
+</div>
+
+<div class="container hidden" id="gift">
+
+<h1>For Hana 🤍</h1>
+
+<p class="subtitle">
+A little message for you 🌸
+</p>
+
+<p id="message"></p>
+
+<div class="gallery">
+
+<div class="photo-card">
+<img src="assets/images/hana1.jpg">
+</div>
+
+<div class="photo-card">
+<img src="assets/images/hana2.jpg">
+</div>
+
+<div class="photo-card">
+<img src="assets/images/hana3.jpg">
+</div>
+
+</div>
+
+<button id="capsuleBtn" onclick="openCapsule()" disabled>
+Time Capsule ⏳
+</button>
+
+</div>
+
+<div class="container hidden" id="capsule">
+
+<h1>Time Capsule ⏳</h1>
+
+<p id="capsuleText"></p>
+
+
+<div id="countdown">
+
+<h2 id="days">0 Days</h2>
+
+<h2 id="hours">0 Hours</h2>
+
+<h2 id="minutes">0 Minutes</h2>
+
+<h2 id="seconds">0 Seconds</h2>
+
+</div>
+
+<button id="openCapsuleBtn" disabled>
+
+🔒 Open Capsule
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
